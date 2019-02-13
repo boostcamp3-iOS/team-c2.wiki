@@ -1,5 +1,7 @@
 # 모듈화
 
+![모듈화](https://github.com/boostcamp3-iOS/team-c2/blob/develop/images/module.png)
+
 # Test Case
 
 ## DustObservatoryManager
