@@ -1,5 +1,3 @@
-테스트 케이스
-
 # DustObservatoryManager
 
 ## requestObservatory(numberOfRows:pageNumber:completion:)
