@@ -6,110 +6,135 @@
 
 ## DustObservatoryManager
 
+> `NetworkManager` 주입
+
 ### requestObservatory(numberOfRows:pageNumber:completion:)
 
-- 잘 돌아가는지
+- 원하는 로직을 잘 처리하는지
+  - 관측소 정보에 관한 XML 데이터를 잘 파싱하여 내려줌 (`ObservatoryResponse`)
 - 에러를 캐치하는지
-- HTTPError 에러를 캐치하는지
-- DustError 에러를 캐치하는지
-- XMLError 에러를 캐치하는지
-
----
+  - `HTTPError` 에러들을 캐치하는지
+  - `DustError` 에러들을 캐치하는지
+  - `XMLError` 에러들을 캐치하는지
+- 데이터가 `nil` 일 때 에러를 캐치하는지
 
 ## DustInfoManager
 
+> `NetworkManager` 주입
+
 ### request(dataTerm:numberOfRows:pageNumber:completion:)
 
-- 잘 돌아가는지
-- DustError 에러를 캐치하는지
-- HTTPError 에러를 캐치하는지
-
----
+- 원하는 로직을 잘 처리하는지
+  - 대기 정보에 관한 XML 데이터를 잘 파싱하여 내려줌 (`DustResponse`)
+- 에러를 캐치하는지
+  - `DustError` 에러들을 캐치하는지
+  - `HTTPError` 에러들을 캐치하는지
+  - `XMLError` 에러들을 캐치하는지
+- 데이터가 `nil` 일 때 에러를 캐치하는지
 
 ## DustInfoService
 
+> `DustInfoManager` 주입
+
 ### requestRecentTimeInfo(completion:)
 
-- 잘 돌아가는지
+- 원하는 로직을 잘 처리하는지
+  - 대기 정보에 관한 XML 데이터를 잘 파싱한 후 최근 시간에 대한 정보를 뽑아내어 내려줌 (`RecentDustInfo`)
 - 에러를 캐치하는지
 
 ### requestDayInfo(completion:)
 
-- 잘 돌아가는지
+- 원하는 로직을 잘 처리하는지
+  - 대기 정보에 관한 XML 데이터를 잘 파싱한 후 오늘 하루에 대한 정보를 뽑아내어 내려줌 (`[Hour: Int]`)
 - 에러를 캐치하는지
 
 ### requestDayInfo(from:to:completion:)
 
-- 잘 돌아가는지
+- 원하는 로직을 잘 처리하는지
+  - 대기 정보에 관한 XML 데이터를 잘 파싱한 후 정해진 기간에 대한 정보를 뽑아내어 내려줌 (`[Date: [Hour: Int]]`)
 - 에러를 캐치하는지
-
----
 
 ## HealthKitService
 
+> `HealthKitManager` 주입
+
 ### requestTodayStepCount(completion:)
 
-- 잘 돌아가는지
+- 원하는 로직을 잘 처리하는지
+  - 오늘의 걸음 수를 내려줌 (`Double`)
+- 에러를 캐치하는지
 
 ### requestTodayDistance(completion:)
 
-- 잘 돌아가는지
+- 원하는 로직을 잘 처리하는지
+  - 오늘의 걸음 거리를 내려줌 (`Double`)
+- 에러를 캐치하는지
 
 ### requestTodayDistancePerHour(completion:)
 
-- 잘 돌아가는지
+- 원하는 로직을 잘 처리하는지
+  - 오늘 하루의 걸음 거리를 뽑아내어 내려줌 (`[Hour: Int]`)
+- 에러를 캐치하는지
 
 ### requestDistancePerHour(from:to:completion:)
 
-- 잘 돌아가는지
-
----
+- 원하는 로직을 잘 처리하는지
+  - 정해진 기간에 대한 걸음 거리를 뽑아내어 내려줌 (`[Hour: Int`])
+- 에러를 캐치하는지
 
 ## CoreDataService
 
+> `CoreDataUserManager` / `CoreDataIntakeManager` 주입
+
 ### requestLastAccessedDate(completion:)
 
-- 잘 돌아가는지
+- 원하는 로직을 잘 처리하는지
+  - 마지막 실행 날짜를 내려줌 (`Date`)
 - 에러를 캐치하는지
 
 ### saveLastAccessedDate(completion:)
 
-- 잘 돌아가는지
+- 원하는 로직을 잘 처리하는지
+  - 마지막 실행 날짜를 저장함
 - 에러를 캐치하는지
 
 ### requestIntakes(from:to:completion:)
 
-- 잘 돌아가는지
+- 원하는 로직을 잘 처리하는지
+  - 정해진 기간에 대한 먼지 흡입량 데이터를 뽑아내어 내려줌 (`[Date: (Int?, Int?)]`)
 - 에러를 캐치하는지
 
 ### saveIntake(fineDust:ultrafineDust:at:completion:)
 
-- 잘 돌아가는지
+- 원하는 로직을 잘 처리하는지
+  - 특정 날짜에 대한 먼지 흡입량 데이터를 저장함
 - 에러를 캐치하는지
-
----
 
 ## FeedbackListService
 
+> `JSONManager` 주입
+
 ### fetchFeedbackCount()
 
-- 잘 돌아가는지
+- 원하는 로직을 잘 처리하는지 (`Int`)
 
 ### fetchFeedbackData(at:)
 
-- 잘 돌아가는지
-
----
+- 원하는 로직을 잘 처리하는지 (`DustFeedback`)
 
 ## IntakeService
 
+> `CoreDataService` / `DustInfoService` / `HealthKitService` 주입
+
 ### requestTodayIntake(completion:)
 
-- 잘 돌아가는지
+- 원하는 로직을 잘 처리하는지
+  - 오늘 하루 동안의 먼지 흡입량 데이터를 계산하여 내려줌 (`Int`)
 - 에러를 캐치하는지
 
 ### requestIntakesInWeek(completion:)
 
-- 코어데이터에 일주일치 정보가 있는 경우 잘 돌아가는지
-- 코어데이터에 일부 정보만 있는 경우 잘 돌아가는지
+- 원하는 로직을 잘 처리하는지
+  - 앱 내부에 일주일치 정보가 모두 있는 경우, 내부 데이터만 활용하여 내려줌 (`Int`)
+  - 앱 내부에 일부 정보만 있는 경우, 빈 정보에 대해서는 네트워킹을 통하여 내려온 데이터와 합쳐 최종 결과를 내려주는지 (`Int`)
 - 에러를 캐치하는지
