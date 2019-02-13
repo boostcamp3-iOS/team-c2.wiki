@@ -8,6 +8,8 @@
 
 > `NetworkManager` 주입
 
+**Coverage: 100.0%**
+
 ### requestObservatory(numberOfRows:pageNumber:completion:)
 
 - 원하는 로직을 잘 처리하는지
@@ -22,6 +24,8 @@
 
 > `NetworkManager` 주입
 
+**Coverage: 100.0%**
+
 ### request(dataTerm:numberOfRows:pageNumber:completion:)
 
 - 원하는 로직을 잘 처리하는지
@@ -35,6 +39,8 @@
 ## DustInfoService
 
 > `DustInfoManager` 주입
+
+**Coverage: 94.5%**
 
 ### requestRecentTimeInfo(completion:)
 
@@ -57,6 +63,8 @@
 ## HealthKitService
 
 > `HealthKitManager` 주입
+
+**Coverage: 30.7%**
 
 ### requestTodayStepCount(completion:)
 
@@ -86,6 +94,8 @@
 
 > `CoreDataUserManager` / `CoreDataIntakeManager` 주입
 
+**Coverage: 98.9%**
+
 ### requestLastAccessedDate(completion:)
 
 - 원하는 로직을 잘 처리하는지
@@ -114,6 +124,8 @@
 
 > `JSONManager` 주입
 
+**Coverage: 16.7%**
+
 ### fetchFeedbackCount()
 
 - 원하는 로직을 잘 처리하는지 (`Int`)
@@ -125,6 +137,8 @@
 ## IntakeService
 
 > `CoreDataService` / `DustInfoService` / `HealthKitService` 주입
+
+**Coverage: 99.3%**
 
 ### requestTodayIntake(completion:)
 
