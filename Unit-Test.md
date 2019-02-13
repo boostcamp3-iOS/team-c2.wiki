@@ -40,7 +40,7 @@
 
 > `DustInfoManager` 주입
 
-**Coverage: 94.5%**
+**Coverage: 95.3%**
 
 ### requestRecentTimeInfo(completion:)
 
