@@ -1,5 +1,7 @@
 # 메모리
 
+- 약 25MB 미만의 메모리 점유
+
 ![메모리](https://github.com/boostcamp3-iOS/team-c2/blob/develop/images/profile_memory.png)
 
 # 네트워크
