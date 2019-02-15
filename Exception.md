@@ -1,4 +1,10 @@
-**네트워크 상태 / HealthKit 권한 상태 / Core Location 권한 상태에 따라 테스트**
+## 사용자의 여러 상황을 테스트
+
+1. 네트워크 연결 상태에 따라
+2. HealthKit 권한 상태에 따라
+3. Core Location 권한 상태에 따라
+
+---
 
 |Network|HealthKit|CoreLocation|비고|
 |---|---|---|---|
