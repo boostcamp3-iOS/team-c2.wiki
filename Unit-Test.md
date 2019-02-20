@@ -129,11 +129,58 @@
 
 ### fetchFeedbackCount()
 
-- 원하는 로직을 잘 처리하는지 (`Int`)
+- 원하는 로직을 잘 처리하는지
+  - 피드백 정보 개수를 잘 가져오는지 (`Int`)
 
 ### fetchFeedbackData(at:)
 
-- 원하는 로직을 잘 처리하는지 (`DustFeedback`)
+- 원하는 로직을 잘 처리하는지 
+  - 특정 인덱스의 피드백 정보를 잘 가져오는지 (`DustFeedback`)
+
+### fetchFeedbackResentDate() 
+
+- 원하는 로직을 잘 처리하는지
+  - 피드백 정보를 최신순으로 잘 가져오는지
+
+### fetchFeedbackTitle()
+- 원하는 로직을 잘 처리하는지
+  - 피드백 정보를 제목순으로 잘 가져오는지
+
+### fetchFeedbackBookmark()
+- 원하는 로직을 잘 처리하는지
+  - 피드백 정보를 즐겨찾기순으로 잘 가져오는지
+
+### saveBookmark()
+- 원하는 로직을 잘 처리하는지
+  - 즐겨찾기한 글의 제목을 잘 저장하는지
+
+### deleteBookmark() 
+- 원하는 로직을 잘 처리하는지
+  - 즐겨찾기한 정보의 제목이 잘 삭제되는지
+  
+### fetchFeedback()
+- 원하는 로직을 잘 처리하는지
+  - 제목으로 특정 피드백 정보를 잘 가져오는지
+  
+### fetchRecommendFeedback() 
+- 원하는 로직을 잘 처리하는지
+  - 현재 흡입량 상태로 추천 피드백 정보를 잘 가져오는지
+  
+  
+  /// 피드백 정보에서 해당 중요도를 가진 정보를 가져와서 섞는 함수 테스트
+  func testFetchImportantFeedbacks() {
+    let importance = ImportanceGrade.normal
+    var result = feedbackListService.fetchFeedbacks(by: importance)
+    result = result.filter { $0.importance == importance.rawValue }
+    XCTAssertNotNil(result)
+  }
+
+
+
+
+
+
+
 
 ## IntakeService
 
