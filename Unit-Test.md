@@ -125,7 +125,7 @@
 
 > `JSONManager` 주입
 
-**Coverage: 16.7%**
+**Coverage: 98.8%**
 
 ### fetchFeedbackCount()
 
