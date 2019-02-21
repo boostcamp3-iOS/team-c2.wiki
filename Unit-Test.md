@@ -20,6 +20,7 @@
   - `XMLError` 에러들을 캐치하는지
 - 데이터가 `nil` 일 때 에러를 캐치하는지
 
+
 ## DustInfoManager
 
 > `NetworkManager` 주입
@@ -35,6 +36,7 @@
   - `HTTPError` 에러들을 캐치하는지
   - `XMLError` 에러들을 캐치하는지
 - 데이터가 `nil` 일 때 에러를 캐치하는지
+
 
 ## DustInfoService
 
@@ -60,6 +62,7 @@
 - 원하는 로직을 잘 처리하는지
   - 대기 정보에 관한 XML 데이터를 잘 파싱한 후 정해진 기간에 대한 정보를 뽑아내어 내려줌 (`[Date: [Hour: Int]]`)
 - 에러를 캐치하는지
+
 
 ## HealthKitService
 
@@ -91,6 +94,7 @@
   - 정해진 기간에 대한 걸음 거리를 뽑아내어 내려줌 (`[Hour: Int`])
 - 에러를 캐치하는지
 
+
 ## CoreDataService
 
 > `CoreDataUserManager` / `CoreDataIntakeManager` 주입
@@ -121,21 +125,17 @@
   - 특정 날짜에 대한 먼지 흡입량 데이터를 저장함
 - 에러를 캐치하는지
 
+
 ## FeedbackListService
 
 > `JSONManager` 주입
 
-**Coverage: 98.8%**
+**Coverage: 98.21%**
 
 ### fetchFeedbackCount()
 
 - 원하는 로직을 잘 처리하는지
   - 피드백 정보 개수를 잘 가져오는지 (`Int`)
-
-### fetchFeedbackData(at:)
-
-- 원하는 로직을 잘 처리하는지 
-  - 특정 인덱스의 피드백 정보를 잘 가져오는지 (`DustFeedback`)
 
 ### fetchFeedbackByResentDate() 
 
