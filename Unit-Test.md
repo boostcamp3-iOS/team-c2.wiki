@@ -85,13 +85,13 @@
 ### requestTodayDistancePerHour(completion:)
 
 - 원하는 로직을 잘 처리하는지
-  - 오늘 하루의 걸음 거리를 뽑아내어 내려줌 (`[Hour: Int]`)
+  - 오늘 하루의 시간당 걸음 거리를 뽑아내어 내려줌 (`[Hour: Int]`)
 - 에러를 캐치하는지
 
 ### requestDistancePerHour(from:to:completion:)
 
 - 원하는 로직을 잘 처리하는지
-  - 정해진 기간에 대한 걸음 거리를 뽑아내어 내려줌 (`[Hour: Int`])
+  - 정해진 날짜 동안에 해당 날짜의 시간당 걸음 거리를 뽑아내어 내려줌 (`[Date: HourIntakePair`])
 - 에러를 캐치하는지
 
 
