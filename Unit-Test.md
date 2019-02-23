@@ -68,7 +68,7 @@
 
 > `HealthKitManager` 주입
 
-**Coverage: 30.7%**
+**Coverage: 97.0%**
 
 ### requestTodayStepCount(completion:)
 
