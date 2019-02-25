@@ -4,7 +4,7 @@
 
 # Test Case
 
-> 20190225. 테스트 대상이 늘어나면서 모든 테스트 케이스를 여기에 기록하기 힘들게 되었습니다.[이 곳](https://github.com/boostcamp3-iOS/team-c2/tree/master/FineDustTests/Test)에 있는 테스트 파일을 참고해 주세요.
+> 테스트 대상이 늘어나면서 모든 테스트 케이스를 여기에 기록하기 힘들게 되었습니다. [이 곳](https://github.com/boostcamp3-iOS/team-c2/tree/master/FineDustTests/Test)에 있는 테스트 파일을 참고해 주세요.
 
 ## DustObservatoryManager
 
