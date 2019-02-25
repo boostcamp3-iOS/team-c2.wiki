@@ -6,4 +6,4 @@
 
 ---
 
-### [중간발표 피드백]()
+### [중간발표 피드백](https://github.com/boostcamp3-iOS/team-c2/wiki/중간발표-피드백)
